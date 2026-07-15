@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 835db5b2e8984ed458230ac5f3a85919, type: 3}
+  m_Name: Player Control Stats
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerControlStats
+  MaxHorizontalSpeed: 7
+  HorizontalAccelerationGrounded: 90
+  HorizontalDecelerationGrounded: 120
+  HorizontalAccelerationAscending: 70
+  HorizontalDecelerationAscending: 45
+  HorizontalAccelerationDescending: 85
+  HorizontalDecelerationDescending: 55
+  HorizontalAccelerationAtApex: 100
+  HorizontalDecelerationAtApex: 40
+  HorizontalTurnMultiplier: 2.5
+  JumpHeight: 1.64
+  ApexTime: 0.375
+  DecendingGravityMultiplier: 1.8
+  ApexGravityMultiplier: 0.65
+  JumpCutMultiplier: 3
+  TerminalVelocity: -10.9
+  BounceGravityMultiplier: 0.475
+  BounceVelocity: 7.5
+  JumpBufferTime: 0.12
+  GroundRaycastDist: 0.29
